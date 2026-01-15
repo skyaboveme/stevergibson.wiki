@@ -10,12 +10,12 @@ Marketing Director with 15+ years leading integrated, cross-functional, multi-ch
 CORE SKILLS
 Integrated Marketing Strategy • GTM and Campaign Planning • Positioning, Messaging, and Creative Briefing • Full-Funnel Media (Search, Programmatic, YouTube, Paid Social) • Lifecycle/CRM and Nurture • Attribution and Analytics (GA4, offline + CRM) • Budget Ownership, Forecasting, and Pacing • Experimentation and Incrementality Testing • Agency and Vendor Management • Executive Communication • Team Leadership • Funnel Metrics (CAC, LTV, MQL/SQL, Lead-to-Sale, Pipeline, Revenue Attribution)
 
-TECHNOLOGY
+TECHNOLOGY 
 Paid Media Platforms: Google Ads (Search, YouTube, Performance Max/PMax), Display & Video 360 (DV360), Meta Ads Manager, Amazon Ads (Sponsored Ads, Amazon DSP), Microsoft Advertising
 Analytics & Tagging: Google Analytics 4 (GA4), Google Analytics 360 (GA360), Looker Studio, Google Tag Manager (GTM)
 Feeds & Listings: Google Merchant Center. 
 
-EXPERIENCE
+EXPERIENCE 
 Director of Marketing - Fullman Firm | Irvine , CA | 04/2020-Current
 Owned performance marketing, paid search, and full-funnel growth for a national debt-relief law firm. Built an AI-assisted audience engine, automated qualification workflows, and cross-channel measurement processes that improved lead velocity and revenue predictability.
 Designed and scaled a paid search + PMax framework across Google and Microsoft, implemented feed-driven DCO for legal services, and integrated offline conversions from CRM to optimize for qualified consultations instead of raw leads.
